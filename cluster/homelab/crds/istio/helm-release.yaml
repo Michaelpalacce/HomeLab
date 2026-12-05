@@ -15,7 +15,7 @@ spec:
   chart:
     spec:
       chart: base
-      version: 1.30.8
+      version: 1.30.9
       interval: 10m
       sourceRef:
         kind: HelmRepository
