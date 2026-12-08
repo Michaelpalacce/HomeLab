@@ -1,6 +1,6 @@
 ---
 cyberchef:
-    image: mpepping/cyberchef:v11.6.0
+    image: mpepping/cyberchef:v11.7.0
     port: 8000
     resources:
         requests:
