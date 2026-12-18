@@ -24,7 +24,7 @@ spec:
       restartPolicy: Always
       containers:
         - name: koffan
-          image: ghcr.io/pansalut/koffan:v2.20.0
+          image: ghcr.io/pansalut/koffan:v2.21.0
           imagePullPolicy: IfNotPresent
           resources:
             requests:
