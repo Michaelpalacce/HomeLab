@@ -1,7 +1,7 @@
 ---
 linkwarden:
   replicas: 1
-  image: ghcr.io/linkwarden/linkwarden:v2.17.0
+  image: ghcr.io/linkwarden/linkwarden:v2.18.0
   port: 3000
   resources:
     requests:
